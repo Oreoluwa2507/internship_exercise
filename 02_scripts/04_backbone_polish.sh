@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 X=${1:?usage: $0 ISOLATE_LETTER BACKBONE_READ_ID}
 ID=${2:?usage: $0 ISOLATE_LETTER BACKBONE_READ_ID}
-D=03_analysis/03_backbone/$X; mkdir -p "$D"
+D=03_analysis/03_backbone/$X/$ID; mkdir -p "$D"
 READS=01_data/isolate_$X.fastq
 
 seqkit grep -p "$ID" "$READS" | seqkit fq2fa | seqkit replace -p "^" -r "backbone_" > "$D/round0.fa"

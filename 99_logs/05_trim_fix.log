@@ -1,0 +1,16 @@
+[31m[ERRO][0m fastx: invalid FASTA/Q format
+draft1: 2147  draft2: 2141
+B_draft1	500	.	CTGCTATT	CT
+B_draft1	1500	.	GGAGAGAG	GGAGAG
+B_draft1	1504	.	AGAGGGGGG	AGGGGG
+B_draft1	1505	.	GA	G
+disagreement positions (empty = good):
+1495 G 159 0.490566
+1496 A 159 0.496855
+draft1: 2162  draft2: 2152
+A_draft1	500	.	CTGG	CG
+A_draft1	1000	.	TGTCGGT	TGT
+A_draft1	1504	.	CCATTGGCCG	CGGCCG
+A_draft1	1517	.	AGGGGGGGGT	AGGGGGGGGGT
+A_draft1	1531	.	GCCCCCCC	GCCCCCCCC
+disagreement positions (empty = good):

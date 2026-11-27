@@ -1,0 +1,76 @@
+##### isolate_B_read330 length 2152
+-- depth, first 15 and last 40 positions (every 5th at the end)
+1 120
+2 120
+3 123
+4 126
+5 126
+6 126
+7 127
+8 127
+9 127
+10 127
+11 126
+12 127
+13 126
+14 127
+15 127
+2115 147
+2120 145
+2125 144
+2130 144
+2135 143
+2140 139
+2145 123
+2150 8
+-- top end coordinates (rev_start = left anchor, fwd_end = right anchor)
+    115 rev_start 1
+    102 fwd_end 2147
+     11 fwd_end 2142
+      5 fwd_end 2149
+      5 fwd_end 2151
+      4 fwd_end 2143
+      3 fwd_end 2139
+      3 fwd_end 2146
+      3 fwd_end 910
+      3 rev_start 236
+      3 rev_start 3
+      3 rev_start 4
+##### isolate_A_read162 length 2207
+-- depth, first 15 and last 40 positions (every 5th at the end)
+1 806
+2 822
+3 846
+4 848
+5 851
+6 856
+7 857
+8 861
+9 859
+10 862
+11 863
+12 865
+13 868
+14 870
+15 869
+2170 218
+2175 214
+2180 207
+2185 203
+2190 200
+2195 197
+2200 184
+2205 180
+-- top end coordinates (rev_start = left anchor, fwd_end = right anchor)
+    702 rev_start 1
+    154 fwd_end 2162
+     87 fwd_end 2160
+     83 fwd_end 2163
+     73 fwd_end 2207
+     55 fwd_end 2161
+     46 fwd_end 2158
+     37 fwd_end 2159
+     31 fwd_end 2154
+     29 fwd_end 2153
+     23 rev_start 3
+     20 fwd_end 2206
