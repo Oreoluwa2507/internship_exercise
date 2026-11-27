@@ -1,0 +1,120 @@
+bash: 02_scripts/02_junction_check.sh: No such file or directory
+bash: 02_scripts/02_junction_check.sh: No such file or directory
+bash: 02_scripts/02_junction_check.sh: No such file or directory
+##### isolate A
+[33m[WARN][0m you may switch on flag -g/--remove-gaps to remove spaces
+seed: isolate_A_read311
+file                             format  type  num_seqs  sum_len  min_len  avg_len  max_len
+03_analysis/02_seed/A/A_seed.fa  FASTA   DNA          1    2,016    2,016    2,016    2,016
+147 + 0 supplementary
+2531 + 0 primary mapped (98.98% : N/A)
+fwd end   0 48
+fwd end   250 78
+fwd end   500 24
+fwd end   750 41
+fwd end   1000 55
+fwd end   1250 49
+fwd end   1500 67
+fwd end   1750 112
+fwd end   2000 763
+fwd start 0 237
+fwd start 250 48
+fwd start 500 183
+fwd start 750 106
+fwd start 1000 129
+fwd start 1250 208
+fwd start 1500 248
+fwd start 1750 78
+rev end   0 146
+rev end   250 208
+rev end   500 84
+rev end   750 116
+rev end   1000 147
+rev end   1250 159
+rev end   1500 132
+rev end   1750 262
+rev end   2000 40
+rev start 0 782
+rev start 250 18
+rev start 500 95
+rev start 750 79
+rev start 1000 82
+rev start 1250 105
+rev start 1500 99
+rev start 1750 34
+##### isolate B
+[33m[WARN][0m you may switch on flag -g/--remove-gaps to remove spaces
+seed: isolate_B_read543
+file                             format  type  num_seqs  sum_len  min_len  avg_len  max_len
+03_analysis/02_seed/B/B_seed.fa  FASTA   DNA          1    1,867    1,867    1,867    1,867
+7 + 0 supplementary
+574 + 0 primary mapped (95.51% : N/A)
+fwd end   0 14
+fwd end   250 21
+fwd end   500 28
+fwd end   750 22
+fwd end   1000 20
+fwd end   1250 18
+fwd end   1500 30
+fwd end   1750 155
+fwd start 0 73
+fwd start 250 33
+fwd start 500 40
+fwd start 750 36
+fwd start 1000 39
+fwd start 1250 50
+fwd start 1500 37
+rev end   0 34
+rev end   250 50
+rev end   500 37
+rev end   750 45
+rev end   1000 38
+rev end   1250 17
+rev end   1500 29
+rev end   1750 16
+rev start 0 160
+rev start 250 25
+rev start 500 31
+rev start 750 17
+rev start 1000 13
+rev start 1250 16
+rev start 1500 4
+##### isolate C
+[33m[WARN][0m you may switch on flag -g/--remove-gaps to remove spaces
+seed: isolate_C_read1707
+file                             format  type  num_seqs  sum_len  min_len  avg_len  max_len
+03_analysis/02_seed/C/C_seed.fa  FASTA   DNA          1    1,908    1,908    1,908    1,908
+68 + 0 supplementary
+2844 + 0 primary mapped (95.76% : N/A)
+fwd end   0 31
+fwd end   250 67
+fwd end   500 35
+fwd end   750 39
+fwd end   1000 54
+fwd end   1250 57
+fwd end   1500 66
+fwd end   1750 1041
+fwd start 0 332
+fwd start 250 168
+fwd start 500 129
+fwd start 750 145
+fwd start 1000 173
+fwd start 1250 226
+fwd start 1500 206
+fwd start 1750 11
+rev end   0 154
+rev end   250 209
+rev end   500 181
+rev end   750 164
+rev end   1000 176
+rev end   1250 200
+rev end   1500 214
+rev end   1750 156
+rev start 0 986
+rev start 250 76
+rev start 500 58
+rev start 750 69
+rev start 1000 120
+rev start 1250 102
+rev start 1500 41
+rev start 1750 2

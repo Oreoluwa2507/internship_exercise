@@ -1,0 +1,4 @@
+file	format	type	num_seqs	sum_len	min_len	avg_len	max_len	Q1	Q2	Q3	sum_gap	N50	Q20(%)	Q30(%)	GC(%)
+01_data/isolate_A.fastq	FASTQ	DNA	2557	1923662	200	752.3	6300	367.0	582.0	1010.0	0	1005	88.70	77.02	47.47
+01_data/isolate_B.fastq	FASTQ	DNA	601	376889	200	627.1	2138	314.0	506.0	808.0	0	784	88.49	76.86	47.29
+01_data/isolate_C.fastq	FASTQ	DNA	2970	2445251	200	823.3	2182	372.0	668.5	1191.0	0	1160	88.07	75.26	47.69

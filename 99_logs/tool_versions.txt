@@ -1,0 +1,12 @@
+### tool versions, env Cress_info, 2026-11-27T10:54:42+01:00
+seqkit: seqkit v2.14.0
+minimap2: 2.31-r1302
+samtools: samtools 1.25
+bcftools: bcftools 1.25
+mafft: v7.526 (2024/Apr/26)
+iqtree: IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+prodigal: Prodigal V2.6.3: February, 2016
+hmmscan: # HMMER 3.4 (Aug 2023); http://hmmer.org/
+blastn: blastn: 2.17.0+
+efetch: 26.0
+racon: 1.5.0
