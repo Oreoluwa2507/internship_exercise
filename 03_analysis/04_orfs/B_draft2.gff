@@ -1,0 +1,6 @@
+##gff-version  3
+# Sequence Data: seqnum=1;seqlen=2141;seqhdr="B_draft2"
+# Model Data: version=Prodigal.v2.6.3;run_type=Metagenomic;model="35|Pyrobaculum_aerophilum_IM2|A|51.4|11|0";gc_cont=51.40;transl_table=11;uses_sd=0
+B_draft2	Prodigal_v2.6.3	CDS	271	1170	20.4	+	0	ID=1_1;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.461;conf=99.08;score=20.36;cscore=15.13;sscore=5.23;rscore=0.48;uscore=0.52;tscore=4.24;
+B_draft2	Prodigal_v2.6.3	CDS	1167	1445	29.0	-	0	ID=1_2;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.423;conf=99.87;score=29.01;cscore=23.90;sscore=5.11;rscore=0.48;uscore=0.39;tscore=4.24;
+B_draft2	Prodigal_v2.6.3	CDS	1583	2140	10.5	-	0	ID=1_3;partial=01;start_type=Edge;rbs_motif=None;rbs_spacer=None;gc_cont=0.480;conf=91.84;score=10.53;cscore=7.31;sscore=3.22;rscore=0.00;uscore=0.00;tscore=3.22;

@@ -1,0 +1,10 @@
+== A: 2 hits
+NC_076496	85.347	1829	96	0.0	1860	Gemycircularvirus sp. strain Vietnam, complete genome
+NC_076496	97.600	250	96	6.08e-118	429	Gemycircularvirus sp. strain Vietnam, complete genome
+== B: 2 hits
+NC_076496	85.315	1825	96	0.0	1853	Gemycircularvirus sp. strain Vietnam, complete genome
+NC_076496	97.510	241	96	6.09e-113	412	Gemycircularvirus sp. strain Vietnam, complete genome
+== C: 3 hits
+NC_076496	93.656	993	57	0.0	1483	Gemycircularvirus sp. strain Vietnam, complete genome
+NC_076496	91.518	224	57	2.97e-81	307	Gemycircularvirus sp. strain Vietnam, complete genome
+NC_076435	85.646	209	10	2.39e-52	211	Chicken genomovirus mg4_1247, complete genome

@@ -1,0 +1,121 @@
+LOCUS       NC_076496               2174 bp    DNA     linear   VRL 05-MAY-2023
+DEFINITION  Gemycircularvirus sp. strain Vietnam, complete genome.
+ACCESSION   NC_076496
+VERSION     NC_076496.1
+DBLINK      BioProject: PRJNA485481
+KEYWORDS    RefSeq.
+SOURCE      Gemycircularvirus sp.
+  ORGANISM  Gemycircularvirus sp.
+            Viruses; Floreoviria; Shotokuvirae; Cressdnaviricota;
+            Repensiviricetes; Geplafuvirales; Genomoviridae; Gemycircularvirus.
+REFERENCE   1  (bases 1 to 2174)
+  AUTHORS   Tu,N.T.K., Hong,N.T.T., Ny,N.T.H., Phuc,T.M., Tam,P.T.T.,
+            Doom,H.Rv., Nghia,H.D.T., Huong,D.T., Han,D.A., Ha,L.T.T., Deng,X.,
+            Thwaites,G., Delwart,E., Virtala,A.-M.K., Vapalahti,O., Baker,S.
+            and Tan,L.V.
+  TITLE     The virome of acute respiratory diseases in individuals with high
+            risk of zoonotic infections
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2174)
+  CONSRTM   NCBI Genome Project
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAY-2023) National Center for Biotechnology
+            Information, NIH, Bethesda, MD 20894, USA
+REFERENCE   3  (bases 1 to 2174)
+  AUTHORS   Tu,N.T.K., Hong,N.T.T., Ny,N.T.H., Phuc,T.M., Tam,P.T.T.,
+            Doom,H.Rv., Nghia,H.D.T., Huong,D.T., Han,D.A., Ha,L.T.T., Deng,X.,
+            Thwaites,G., Delwart,E., Virtala,A.-M.K., Vapalahti,O., Baker,S.
+            and Tan,L.V.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (21-JUN-2020) Emerging Infections, Oxford University
+            Clinical Research Unit, 764 Vo Van Kiet, District 5, Ho Chi Minh
+            764, Vietnam
+COMMENT     PROVISIONAL REFSEQ: This record has not yet been subject to final
+            NCBI review. The reference sequence is identical to MT649486.
+            
+            ##Assembly-Data-START##
+            Assembly Method       :: De novo v. Geneious 8.1.5
+            Coverage              :: x186
+            Sequencing Technology :: Illumina; Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..2174
+                     /organism="Gemycircularvirus sp."
+                     /mol_type="genomic DNA"
+                     /strain="Vietnam"
+                     /isolation_source="nasal-throat swab from female patient
+                     in acute respiratory diseases"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:1983771"
+                     /geo_loc_name="Viet Nam"
+                     /collection_date="08-Aug-2013"
+     gene            30..926
+                     /locus_tag="QKO69_gp1"
+                     /db_xref="GeneID:80536828"
+     CDS             30..926
+                     /locus_tag="QKO69_gp1"
+                     /codon_start=1
+                     /product="capsid protein"
+                     /protein_id="YP_010798589.1"
+                     /db_xref="GeneID:80536828"
+                     /translation="MAYRSAFRRRFYNRRRYRPYGSRKRRSYRGRRRYGGRRGYRRRN
+                     RVIPKSRVLSPYNNKNDVIRPAHNTNNNPVTEIASTSTQPNTLMLFCPTARTRPTYDS
+                     ALGSRESRHGRFNDKIYLSGYKERINISAFVSFLWRRIVFWAYVQIPAAMGPRKGGSD
+                     ASANTYYTRQMTPIENQLDLRTLVFEGNQGVDYDVDTLIQAPVNRRWVHVQMDKTYNI
+                     NPNTTNPKIFNFNHYYRGGPLWYQDNESGNYNTGSPWSCPNRASKGNMYILDIFSPGV
+                     QADQGRNMGLVQCEGRLYWSES"
+     gene            complement(923..2074)
+                     /locus_tag="QKO69_gp2"
+                     /db_xref="GeneID:80536827"
+     CDS             complement(join(923..1224,1375..2074))
+                     /locus_tag="QKO69_gp2"
+                     /codon_start=1
+                     /product="replication protein"
+                     /protein_id="YP_010798590.1"
+                     /db_xref="GeneID:80536827"
+                     /translation="MSTSQFRFRAKSCLLTYSQTTEPQQDAFLHRAENHFNYVADALG
+                     TPRVYRLGRERHNDGGTHFHVFISWSERVSFRNQSLLDFHGSHPNIKPIPRTPEHAFD
+                     YAGKDGDVIYECGERPGKSGTLSSGRDSIWADALSQQCEEDFLSVLRNRAPRDFVLYF
+                     NAIKNYTAWHFASEAPEYHPPEFETIQCPELDIFNEWLSQSGIGGRERPTGRVRSLCI
+                     WGKTRLGKTVLTRSLGKHNYWLNMWNADYAYDDVEYAVFDDIIGGFEQMRSYKAWFGA
+                     QETFDVSDKYRHKKRMHWGKPSIWLSNYSPYESGNLDHEWWEENVITIHLENKIVTS"
+ORIGIN      
+        1 tttctcgtca tgagtggatt tcttacaaca tggcgtatcg atctgcattt cgtcgacggt
+       61 tctacaatcg acgacgctat cgcccatatg gaagtcgaaa gcgacgttcc taccgaggac
+      121 gaagaagata cggaggacga cgaggatacc gaagaagaaa ccgcgtgatt cctaagtccc
+      181 gcgtcttgtc tccctacaac aataaaaatg acgttattcg tcccgcccac aatacgaata
+      241 acaatcctgt tacggagatt gcctctactt cgacgcagcc taatactttg atgttgtttt
+      301 gtccgaccgc tcgtacccgt cccacttatg attctgctct tgggtcccgt gaaagccgcc
+      361 atggtcgctt taacgacaaa atttatttaa gtgggtataa ggagcgcatt aatattagtg
+      421 cgtttgtatc gtttttgtgg agacgtattg tgttttgggc gtacgtccag attcctgctg
+      481 ctatgggtcc acgcaagggt ggtagtgatg cttcagccaa tacctattat actcgtcaga
+      541 tgacccccat tgagaatcag ttggaccttc gcactttagt gtttgagggc aatcagggtg
+      601 tggattatga tgtggatacc ctgattcagg ctccagtgaa taggaggtgg gtccatgtgc
+      661 agatggataa gacctataat atcaacccga acacgacgaa cccgaagatc tttaatttca
+      721 atcattacta tcgtggtgga cccttgtggt atcaggataa tgagagtggg aattacaata
+      781 ctggttctcc gtggagttgc cctaatcgtg cttccaaggg taatatgtac atcctggata
+      841 tattctctcc tggtgtccag gctgatcaag gtcgaaatat gggattggtg cagtgtgaag
+      901 gaaggcttta ttggtctgaa tcttagctag ttacaatttt gttttctaaa tgtattgtga
+      961 tgacgttttc ctcccaccat tcgtgatcca gatttccact ttcgtatgga ctgtagttgg
+     1021 acagccagat actaggtttt ccccaatgca tccttttctt gtgtctatat ttgtcagaca
+     1081 cgtcaaaggt ttcttgggca ccgaaccatg ctttgtagga tctcatttgt tcgaatcctc
+     1141 ctatgatgtc atcgaatact gcgtactcca catcgtcgta tgcgtagtcg gcgttccaca
+     1201 tgttcagcca atagttatgt ttacctgagt cagttagcca ttgccggccg gagagggagg
+     1261 ggtaggggcc cccccgaata ccgaaggccg gccaacacaa gtcacctgcc ctagcggcga
+     1321 gcgtatgcgt gacagttcag ttccgggtgt gggcgaagcc cacgcatagc ttacctagtg
+     1381 atcttgttaa aactgttttc cccagtctcg tcttgcccca gatgcatagg cttcttactc
+     1441 ttccggttgg tcgttctcgt cccccgattc cagattgaga aagccattca ttgaagatgt
+     1501 cgagctccgg gcattggatc gtctcaaatt cgggcggatg atactcaggg gcctccgagg
+     1561 caaagtgcca tgctgtgtag ttcttgattg cattaaaata gaggacaaag tctcttggag
+     1621 ccctgttgcg cagaaccgac aaaaagtctt cttcgcattg ttgagataga gcatctgccc
+     1681 atatgctgtc acgtccgctt gaaagagttc cagattttcc aggtctctct ccacattcat
+     1741 atatgacgtc accatccttt ccggcataat cgaaagcgtg ttcaggcgtt cttggaattg
+     1801 gcttaatatt tgggtgagag ccatgaaagt cgaggagtga ttggttcctg aaagagactc
+     1861 tctccgacca agagatgaaa acatggaaat gagttccgcc atcgttatga cgttcccttc
+     1921 caagtcggta gacgcgagga gttccgagag catcggcaac atagttgaaa tgattctccg
+     1981 ctcggtgtaa aaacgcatct tgttgtggct cagtggtttg cgagtacgta agcagacagg
+     2041 acttagcgcg gaatcgaaac tgggacgtag acattataag attctgtcta cgtcccagcg
+     2101 tcccagcgtc ccaggtcggg ttataaatac cccttcccga cccacctgta ccacaggtta
+     2161 cgctgagtta tttt
+//

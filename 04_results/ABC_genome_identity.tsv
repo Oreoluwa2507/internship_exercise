@@ -1,0 +1,4 @@
+pair	aligned_cols	id_over_aligned_%	id_over_alnlen_%
+A_genome-B_genome	2139	100.0	98.1
+A_genome-C_genome	2118	76.1	73.9
+B_genome-C_genome	2105	75.9	73.3
