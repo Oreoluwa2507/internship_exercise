@@ -1,0 +1,6 @@
+##gff-version 3
+##PAF	lcl|NC_076496.1_prot_YP_010798590.1_2	333	0	333	-	C_x2	4344	1173	2324	939	1001	0	AS:i:1695	ms:i:1730	np:i:324	fs:i:1	st:i:0	da:i:0	do:i:0	cg:Z:50M2F183M153U99M	cs:Z::11*gccS:10*caaP:13*gacN*catY:1*accA*aatD:3*gctT:5-ct:14*gcaV:2*gctS:41*atcV:3*cgtC:15*ggcS:79*aacT:3*aagR:15*gccT:3*gG~gt150ag-gt:18*gacE:38*ctgM*cagH:32*attL*caaE:6
+C_x2	miniprot	mRNA	1171	2324	1730	-	.	ID=MP000001;Rank=1;Identity=0.9381;Positive=0.9710;Frameshift=1;Target=lcl|NC_076496.1_prot_YP_010798590.1_2 1 333
+C_x2	miniprot	CDS	1623	2324	1180	-	0	Parent=MP000001;Rank=1;Identity=0.9332;Frameshift=1;Target=lcl|NC_076496.1_prot_YP_010798590.1_2 1 233
+C_x2	miniprot	CDS	1171	1472	550	-	2	Parent=MP000001;Rank=1;Identity=0.9495;Target=lcl|NC_076496.1_prot_YP_010798590.1_2 234 333
+C_x2	miniprot	stop_codon	1171	1173	0	-	0	Parent=MP000001;Rank=1

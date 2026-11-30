@@ -10,3 +10,5 @@ hmmscan: # HMMER 3.4 (Aug 2023); http://hmmer.org/
 blastn: blastn: 2.17.0+
 efetch: 26.0
 racon: 1.5.0
+miniprot: 0.18-r281
+miniprot: 0.18-r281

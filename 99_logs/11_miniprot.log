@@ -1,0 +1,26 @@
+== A
+2457 3356 + Parent=MP000001;Rank=1;Identity=0.7342;Target=lcl|NC_076496.1_prot_YP_01079858
+280 1179 + Parent=MP000002;Rank=2;Identity=0.7342;Target=lcl|NC_076496.1_prot_YP_010798589
+1628 2327 - Parent=MP000003;Rank=1;Identity=0.9658;Target=lcl|NC_076496.1_prot_YP_01079859
+1176 1477 - Parent=MP000003;Rank=1;Identity=1.0000;Target=lcl|NC_076496.1_prot_YP_01079859
+== B
+2410 3309 + Parent=MP000001;Rank=1;Identity=0.7342;Target=lcl|NC_076496.1_prot_YP_01079858
+271 1170 + Parent=MP000002;Rank=2;Identity=0.7342;Target=lcl|NC_076496.1_prot_YP_010798589
+1619 2280 - Parent=MP000003;Rank=1;Identity=0.9103;Frameshift=1;Target=lcl|NC_076496.1_pro
+1167 1468 - Parent=MP000003;Rank=1;Identity=1.0000;Target=lcl|NC_076496.1_prot_YP_01079859
+== C
+1623 2324 - Parent=MP000001;Rank=1;Identity=0.9332;Frameshift=1;Target=lcl|NC_076496.1_pro
+1171 1472 - Parent=MP000001;Rank=1;Identity=0.9495;Target=lcl|NC_076496.1_prot_YP_01079859
+== A
+2457 3356 + Parent=MP000001;Rank=1;Identity=0.7342;Target=lcl|NC_076496.1_prot_YP_01079858
+280 1179 + Parent=MP000002;Rank=2;Identity=0.7342;Target=lcl|NC_076496.1_prot_YP_010798589
+1628 2327 - Parent=MP000003;Rank=1;Identity=0.9658;Target=lcl|NC_076496.1_prot_YP_01079859
+1176 1477 - Parent=MP000003;Rank=1;Identity=1.0000;Target=lcl|NC_076496.1_prot_YP_01079859
+== B
+2410 3309 + Parent=MP000001;Rank=1;Identity=0.7342;Target=lcl|NC_076496.1_prot_YP_01079858
+271 1170 + Parent=MP000002;Rank=2;Identity=0.7342;Target=lcl|NC_076496.1_prot_YP_010798589
+1619 2280 - Parent=MP000003;Rank=1;Identity=0.9103;Frameshift=1;Target=lcl|NC_076496.1_pro
+1167 1468 - Parent=MP000003;Rank=1;Identity=1.0000;Target=lcl|NC_076496.1_prot_YP_01079859
+== C
+1623 2324 - Parent=MP000001;Rank=1;Identity=0.9332;Frameshift=1;Target=lcl|NC_076496.1_pro
+1171 1472 - Parent=MP000001;Rank=1;Identity=0.9495;Target=lcl|NC_076496.1_prot_YP_01079859

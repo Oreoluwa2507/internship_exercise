@@ -1,0 +1,14 @@
+##gff-version 3
+##PAF	lcl|NC_076496.1_prot_YP_010798589.1_1	298	0	298	+	A_x2	4354	2456	3353	663	903	0	AS:i:1189	ms:i:1189	np:i:251	fs:i:0	st:i:0	da:i:0	do:i:0	cg:Z:17M3D12M1I4M1I263M	cs:Z::4*cgtS*tccA:2*ggaR:2*aacY*cgtN:4-ccactccgt:1*aaaP:1*gcaG*ggtS:1*aggK:1*tccR*ttcS:2+G:1*ggaR*aacR:1+G*agaG:1*ggaR:1*ttcY:28*tctT:6*cctE:1*aatA:2*gcgS*gggT*aatQ:4*ttgM:10*tatT*cttY:1*gggS*tctA*gtgL*atgG:10*gagD:4*accS:8*aatS*gtcA*tcaF*ctgV*cctS*acgF:8*tctA:3*ttgI:3*attM:6*gctS:3*gggA:1*gccT:8*gtgI:2*accQ:2*attL:3*ataV:3*acgN*tcaQ:4*ggtD:10*accR:1*tttW:9*cgtN*ttgI:5*gtcN:3*tacF*actN:8*cgtP:3*ttgQ:1*gatN:4*ttcY:7*gctC:8*ttgM:2*tttL:8*caaA*gagD*gaaQ*agtG*ggaR*gatN*cgtM*gctG*gttL:9*gctS:1*ggcS
+A_x2	miniprot	mRNA	2457	3356	1189	+	.	ID=MP000001;Rank=1;Identity=0.7342;Positive=0.8339;Target=lcl|NC_076496.1_prot_YP_010798589.1_1 1 298
+A_x2	miniprot	CDS	2457	3356	1189	+	0	Parent=MP000001;Rank=1;Identity=0.7342;Target=lcl|NC_076496.1_prot_YP_010798589.1_1 1 298
+A_x2	miniprot	stop_codon	3354	3356	0	+	0	Parent=MP000001;Rank=1
+##PAF	lcl|NC_076496.1_prot_YP_010798589.1_1	298	0	298	+	A_x2	4354	279	1176	663	903	0	AS:i:1189	ms:i:1189	np:i:251	fs:i:0	st:i:0	da:i:0	do:i:0	cg:Z:17M3D12M1I4M1I263M	cs:Z::4*cgtS*tccA:2*ggaR:2*aacY*cgtN:4-ccactccgt:1*aaaP:1*gcaG*ggtS:1*aggK:1*tccR*ttcS:2+G:1*ggaR*aacR:1+G*agaG:1*ggaR:1*ttcY:28*tctT:6*cctE:1*aatA:2*gcgS*gggT*aatQ:4*ttgM:10*tatT*cttY:1*gggS*tctA*gtgL*atgG:10*gagD:4*accS:8*aatS*gtcA*tcaF*ctgV*cctS*acgF:8*tctA:3*ttgI:3*attM:6*gctS:3*gggA:1*gccT:8*gtgI:2*accQ:2*attL:3*ataV:3*acgN*tcaQ:4*ggtD:10*accR:1*tttW:9*cgtN*ttgI:5*gtcN:3*tacF*actN:8*cgtP:3*ttgQ:1*gatN:4*ttcY:7*gctC:8*ttgM:2*tttL:8*caaA*gagD*gaaQ*agtG*ggaR*gatN*cgtM*gctG*gttL:9*gctS:1*ggcS
+A_x2	miniprot	mRNA	280	1179	1189	+	.	ID=MP000002;Rank=2;Identity=0.7342;Positive=0.8339;Target=lcl|NC_076496.1_prot_YP_010798589.1_1 1 298
+A_x2	miniprot	CDS	280	1179	1189	+	0	Parent=MP000002;Rank=2;Identity=0.7342;Target=lcl|NC_076496.1_prot_YP_010798589.1_1 1 298
+A_x2	miniprot	stop_codon	1177	1179	0	+	0	Parent=MP000002;Rank=2
+##PAF	lcl|NC_076496.1_prot_YP_010798590.1_2	333	0	333	-	A_x2	4354	1178	2327	975	999	0	AS:i:1757	ms:i:1792	np:i:327	fs:i:0	st:i:0	da:i:0	do:i:0	cg:Z:233M153U99M	cs:Z::109*atcV:3*cgtC:52*gcaT:1*tacW:19*gagP:3*cgaI:16*aacT:19*gcaT:3*gG~gt150ag-gt:99
+A_x2	miniprot	mRNA	1176	2327	1792	-	.	ID=MP000003;Rank=1;Identity=0.9760;Positive=0.9820;Target=lcl|NC_076496.1_prot_YP_010798590.1_2 1 333
+A_x2	miniprot	CDS	1628	2327	1223	-	0	Parent=MP000003;Rank=1;Identity=0.9658;Target=lcl|NC_076496.1_prot_YP_010798590.1_2 1 233
+A_x2	miniprot	CDS	1176	1477	569	-	2	Parent=MP000003;Rank=1;Identity=1.0000;Target=lcl|NC_076496.1_prot_YP_010798590.1_2 234 333
+A_x2	miniprot	stop_codon	1176	1178	0	-	0	Parent=MP000003;Rank=1
