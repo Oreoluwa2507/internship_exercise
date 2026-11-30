@@ -1,0 +1,4 @@
+pair	aligned_cols	id_over_aligned_%	id_over_alnlen_%
+A_CP-B_CP	299	100.0	95.5
+A_CP-C_CP	287	48.1	44.1
+B_CP-C_CP	287	48.1	44.1

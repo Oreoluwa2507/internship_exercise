@@ -24,3 +24,4 @@ venv/
 # But always keep the provided raw data and folder placeholders
 !01_data/*.fastq
 !**/.gitkeep
+*.fai
