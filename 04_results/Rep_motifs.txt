@@ -1,0 +1,15 @@
+A 333
+   I (LTY) [(15, 'LTY')]
+   II (HxH) [(62, 'HFH')]
+   III (YxxK) [(103, 'YAGK'), (286, 'YRHK')]
+   WalkerA (GxxxxGK[ST]) [(220, 'GKTRLGKT')]
+C 333
+   I (LTY) [(15, 'LTY')]
+   II (HxH) [(62, 'HFH')]
+   III (YxxK) [(103, 'YAGK'), (286, 'YRHK')]
+   WalkerA (GxxxxGK[ST]) [(220, 'GKTRLGKT')]
+ref 333
+   I (LTY) [(15, 'LTY')]
+   II (HxH) [(62, 'HFH')]
+   III (YxxK) [(103, 'YAGK'), (286, 'YRHK')]
+   WalkerA (GxxxxGK[ST]) [(220, 'GKTRLGKT')]
