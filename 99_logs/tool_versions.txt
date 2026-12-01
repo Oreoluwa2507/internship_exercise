@@ -12,3 +12,4 @@ efetch: 26.0
 racon: 1.5.0
 miniprot: 0.18-r281
 miniprot: 0.18-r281
+vsearch: vsearch v2.32.0_linux_x86_64, 3.7GB RAM, 8 cores

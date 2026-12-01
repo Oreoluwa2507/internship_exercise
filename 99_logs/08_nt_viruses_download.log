@@ -4,4 +4,10 @@ The contents of https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.00.tar.gz are u
 The contents of https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.01.tar.gz are up to date in your system.
 The contents of https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.02.tar.gz are up to date in your system.
 Downloading https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.03.tar.gz... [OK]
-Downloading https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.04.tar.gz...
+Downloading https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.04.tar.gz...curl: (56) Recv failure: Connection reset by peer
+corrupt https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.04.tar.gz or https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.04.tar.gz.md5 download, trying again.
+Downloading https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.04.tar.gz... [OK]
+Downloading https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.05.tar.gz... [OK]
+Downloading https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.06.tar.gz... [OK]
+Downloading https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.07.tar.gz... [OK]
+Downloading https://ftp.ncbi.nlm.nih.gov/blast/db/nt_viruses.08.tar.gz...
